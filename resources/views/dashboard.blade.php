@@ -15,7 +15,7 @@
                 </h3>
             </div>
             <div class="card-body">
-                <p class="mb-0">Has iniciado sesión correctamente. Aquí puedes visualizar la rotación operativa del día.</p>
+                <p class="mb-0">Has iniciado sesión correctamente XD. Aquí puedes visualizar la rotación operativa del día.</p>
             </div>
         </div>
 
